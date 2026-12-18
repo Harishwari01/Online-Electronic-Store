@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Product</title>
+
+<style>
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 25px 15px;
+	font-family: Arial, sans-serif;
+	background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+	color: #14532d;
+}
+
+.card {
+	width: min(500px, 94%);
+	padding: 32px;
+	background: white;
+	border-radius: 18px;
+	box-shadow: 0 14px 35px rgba(20, 83, 45, 0.18);
+}
+
+h1 {
+	margin: 0 0 8px;
+	text-align: center;
+	font-size: 28px;
+	color: #14532d;
+}
+
+.subtitle {
+	margin: 0 0 26px;
+	text-align: center;
+	font-size: 15px;
+	color: #64748b;
+}
+
+.form-group {
+	margin-bottom: 16px;
+}
+
+label {
+	display: block;
+	margin-bottom: 7px;
+	font-size: 15px;
+	font-weight: bold;
+	color: #14532d;
+}
+
+input[type="text"] {
+	width: 100%;
+	padding: 11px;
+	border: 1px solid #86efac;
+	border-radius: 7px;
+	font-size: 16px;
+	outline: none;
+}
+
+input[type="text"]:focus {
+	border-color: #16a34a;
+	box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+input[type="submit"] {
+	width: 100%;
+	margin-top: 6px;
+	padding: 13px;
+	border: 0;
+	border-radius: 7px;
+	background: #16a34a;
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+input[type="submit"]:hover {
+	background: #15803d;
+}
+</style>
+</head>
+
+<body>
+	<div class="card">
+		<h1>Add New Product</h1>
+		<p class="subtitle">Enter the product details below.</p>
+
+		<form action="aps" method="post">
+
+			<div class="form-group">
+				<label>Product Code</label>
+				<input type="text" name="pCode" required>
+			</div>
+
+			<div class="form-group">
+				<label>Product Name</label>
+				<input type="text" name="PName" required>
+			</div>
+
+			<div class="form-group">
+				<label>Company</label>
+				<input type="text" name="PCompany" required>
+			</div>
+
+			<div class="form-group">
+				<label>Price</label>
+				<input type="text" name="Pprice" required>
+			</div>
+
+			<div class="form-group">
+				<label>Quantity</label>
+				<input type="text" name="PQuantity" required>
+			</div>
+
+			<input type="submit" value="Add Product">
+		</form>
+	</div>
+</body>
+</html>
